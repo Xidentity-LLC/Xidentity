@@ -18,7 +18,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;600;800&family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
     
     <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <script>
         tailwind.config = {
@@ -56,8 +56,8 @@
     <!-- Navigation -->
     <nav class="fixed w-full top-0 z-50 bg-black/80 backdrop-blur-md border-b border-border transition-all duration-300" id="navbar">
         <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-            <a href="#" class="flex items-center space-x-2 group">
-                <span class="text-2xl font-sans font-bold tracking-widest text-white group-hover:text-xred transition-colors duration-300">XIDENTITY</span>
+            <a href="#" class="flex items-center group" aria-label="XIdentity home">
+                <img src="public/logos/xidentity-wordmark.png" alt="XIdentity" class="h-5 md:h-6 w-auto opacity-90 group-hover:opacity-100 transition-opacity duration-300">
             </a>
             
             <div class="hidden md:flex space-x-8 items-center">
@@ -98,11 +98,10 @@
         </div>
 
         <div class="z-10 max-w-5xl mx-auto flex flex-col items-center">
-            <!-- Replace with actual logo image later -->
             <div class="mb-12 relative group cursor-pointer">
                 <div class="absolute -inset-1 bg-gradient-to-r from-xred to-xblue opacity-20 blur group-hover:opacity-40 transition duration-1000 group-hover:duration-200"></div>
-                <h1 class="text-7xl md:text-[9rem] font-sans font-bold tracking-tighter leading-none relative z-10 text-transparent bg-clip-text bg-white drop-shadow-lg">
-                    X<span class="text-xred">I</span>DENTITY
+                <h1 class="relative z-10">
+                    <img src="public/logos/xidentity-wordmark.png" alt="XIdentity" class="w-[85vw] max-w-3xl h-auto drop-shadow-lg">
                 </h1>
             </div>
             
@@ -376,14 +375,17 @@
                 <!-- Center Node -->
                 <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-20">
                     <div class="w-24 h-24 bg-black border-2 border-white rounded-full flex items-center justify-center shadow-[0_0_30px_rgba(255,255,255,0.2)]">
-                        <span class="text-3xl font-sans font-bold">X<span class="text-xred">I</span></span>
+                        <img src="public/logos/xidentity-mark.png" alt="XIdentity" class="w-12 h-12">
                     </div>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 relative z-10">
                     <!-- X Payments -->
                     <div class="bg-surface border border-border p-8 h-64 flex flex-col justify-between group hover:border-white transition-all duration-300">
-                        <h4 class="text-2xl font-bold font-sans">𝕏 Payments</h4>
+                        <div class="flex items-center space-x-4">
+                            <svg class="h-9 w-auto text-white" viewBox="0 0 24 24" fill="currentColor" role="img" aria-label="X"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg>
+                            <h4 class="text-2xl font-bold font-sans">Payments</h4>
+                        </div>
                         <div>
                             <div class="w-full h-[1px] bg-border mb-4 group-hover:bg-white transition-colors duration-300"></div>
                             <p class="text-gray-400 text-xs uppercase tracking-widest">Instant friction-less transaction authorization without pins or secondary devices.</p>
@@ -392,7 +394,10 @@
 
                     <!-- xAI / Grok -->
                     <div class="bg-surface border border-border p-8 h-64 flex flex-col justify-between group hover:border-xblue transition-all duration-300 mt-0 lg:mt-12">
-                        <h4 class="text-2xl font-bold font-sans">xAI / Grok</h4>
+                        <div class="flex items-center space-x-4">
+                            <svg class="h-9 w-auto text-white group-hover:text-xblue transition-colors duration-300" viewBox="0 0 466.04 516.93" fill="currentColor" role="img" aria-label="xAI"><polygon points="0.12 182.71 234.14 516.92 338.15 516.92 104.13 182.71 0.12 182.71"/><polygon points="0 516.92 104.08 516.92 156.08 442.67 104.04 368.34 0 516.92"/><polygon points="466.04 0 361.96 0 182.1 256.86 234.15 331.18 466.04 0"/><polygon points="380.78 516.92 466.04 516.92 466.04 37.16 380.78 158.92 380.78 516.92"/></svg>
+                            <h4 class="text-2xl font-bold font-sans">xAI / Grok</h4>
+                        </div>
                         <div>
                             <div class="w-full h-[1px] bg-border mb-4 group-hover:bg-xblue transition-colors duration-300"></div>
                             <p class="text-gray-400 text-xs uppercase tracking-widest">Personalized AI context boundaries secured by physical presence.</p>
@@ -401,7 +406,10 @@
 
                     <!-- Tesla -->
                     <div class="bg-surface border border-border p-8 h-64 flex flex-col justify-between group hover:border-xred transition-all duration-300">
-                        <h4 class="text-2xl font-bold font-sans tracking-widest">TESLA</h4>
+                        <div class="flex items-center space-x-4">
+                            <svg class="h-9 w-auto text-white group-hover:text-xred transition-colors duration-300" viewBox="0 0 24 24" fill="currentColor" role="img" aria-label="Tesla"><path d="M12 5.362l2.475-3.026s4.245.09 8.471 2.054c-1.082 1.636-3.231 2.438-3.231 2.438-.146-1.439-1.154-1.79-4.354-1.79L12 24 8.619 5.034c-3.18 0-4.188.354-4.335 1.792 0 0-2.146-.795-3.229-2.43C5.28 2.431 9.525 2.34 9.525 2.34L12 5.362l-.004.002H12v-.002zm0-3.899c3.415-.03 7.326.528 11.328 2.28.535-.968.672-1.395.672-1.395C19.625.612 15.528.015 12 0 8.472.015 4.375.61 0 2.349c0 0 .195.525.672 1.396C4.674 1.989 8.585 1.435 12 1.46v.003z"/></svg>
+                            <h4 class="text-2xl font-bold font-sans tracking-widest">TESLA</h4>
+                        </div>
                         <div>
                             <div class="w-full h-[1px] bg-border mb-4 group-hover:bg-xred transition-colors duration-300"></div>
                             <p class="text-gray-400 text-xs uppercase tracking-widest">Walk-away locking, profile loading, and FSD authorization.</p>
@@ -410,7 +418,10 @@
 
                     <!-- Neuralink / Starlink -->
                     <div class="bg-surface border border-border p-8 h-64 flex flex-col justify-between group hover:border-white transition-all duration-300 mt-0 lg:mt-12">
-                        <h4 class="text-2xl font-bold font-sans">Neuralink</h4>
+                        <div class="flex items-center space-x-4">
+                            <svg class="h-7 w-auto text-white" viewBox="0 0 56 35" fill="currentColor" role="img" aria-label="Neuralink"><path fill-rule="evenodd" clip-rule="evenodd" d="M30.8777 22.4886H0.705078L22.5011 2.28693C24.3585 0.565492 27.0293 -0.000275522 29.47 0.809903C31.9102 1.62058 33.6439 3.6498 33.994 6.10498L37.476 30.5019C37.5803 31.2306 38.0767 31.8049 38.8036 32.0367C39.5305 32.2696 40.2868 32.0946 40.8255 31.572L50.1712 22.4886H39.4676L39.1096 20.2688H55.7051L42.4717 33.131C41.6499 33.9302 40.5593 34.3566 39.4367 34.3566C38.9823 34.3566 38.5221 34.2862 38.073 34.1429C36.5143 33.6455 35.4074 32.3656 35.1842 30.8031L31.7021 6.40672C31.4673 4.75921 30.3499 3.45166 28.7127 2.90802C27.0759 2.36337 25.3548 2.72899 24.108 3.88365L6.42923 20.2688H30.5522L30.8777 22.4886Z"/></svg>
+                            <h4 class="text-2xl font-bold font-sans">Neuralink</h4>
+                        </div>
                         <div>
                             <div class="w-full h-[1px] bg-border mb-4 group-hover:bg-white transition-colors duration-300"></div>
                             <p class="text-gray-400 text-xs uppercase tracking-widest">Base-layer read/write authentication for high-bandwidth BCI.</p>
@@ -483,7 +494,7 @@
     <footer class="bg-black py-12 border-t border-border relative z-10">
         <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
             <div class="mb-6 md:mb-0">
-                <span class="text-xl font-sans font-bold tracking-widest text-white">XIDENTITY</span>
+                <img src="public/logos/xidentity-wordmark.png" alt="XIdentity" class="h-5 w-auto">
                 <p class="text-gray-600 text-xs uppercase tracking-widest mt-2">&copy; 2026 XIdentity LLC. All rights reserved.</p>
             </div>
             
